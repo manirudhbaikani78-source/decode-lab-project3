@@ -1,0 +1,20 @@
+{
+  "name": "project3-database-integration",
+  "version": "1.0.0",
+  "description": "DecodeLabs Full Stack Internship — Project 3: Database Integration with Node.js, Express, and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "dotenv": "16.4.5",
+    "express": "4.19.2",
+    "express-validator": "7.1.0",
+    "mongoose": "8.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.3"
+  }
+}
